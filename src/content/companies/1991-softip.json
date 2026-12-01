@@ -1,0 +1,16 @@
+{
+  "id": "softip",
+  "name": "SOFTIP, a. s.",
+  "overview": "Slovenská softvérová firma, ktorá vznikla 26. marca 1991 v Banskej Bystrici. Vyvíja vlastné podnikové informačné systémy – ERP SOFTIP PROFIT PLUS a personálny a mzdový systém SOFTIP HR PLUS. Podľa výročnej správy z roku 2020 bola najväčším slovenským výrobcom podnikových informačných systémov; dnes sídli v Bratislave.",
+  "founded": 1991,
+  "milestones": [
+    { "year": 1991, "event": "Založenie SOFTIP, s. r. o. v Banskej Bystrici (26. marca); prvým programom sú Platy a mzdy." },
+    { "year": 1994, "event": "Vstup na český trh a založenie dcérskej spoločnosti SOFTIP BOHEMIA v Prahe." },
+    { "year": 1997, "event": "Transformácia SOFTIP, s. r. o. na akciovú spoločnosť SOFTIP, a. s." },
+    { "year": 2007, "event": "Začiatok partnerstva so spoločnosťou SAP." },
+    { "year": 2012, "event": "Vstup investora PMK Invest do spoločnosti." },
+    { "year": 2017, "event": "Akvizícia spoločnosti GT Systems 2." },
+    { "year": 2021, "event": "Tridsiate výročie vzniku spoločnosti." }
+  ],
+  "projects": ["softip-platy-a-mzdy"]
+}

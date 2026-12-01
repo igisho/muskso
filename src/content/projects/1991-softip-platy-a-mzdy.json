@@ -1,0 +1,27 @@
+{
+  "id": "softip-platy-a-mzdy",
+  "title": "SOFTIP Platy a mzdy",
+  "type": "application",
+  "year_start": 1991,
+  "importance": 3,
+  "authors": ["Daniel Dobrota", "Ján Kulhány", "Ľubomír Ludha", "Jozef Sudolský"],
+  "tags": ["payroll", "accounting", "business", "erp", "1990s"],
+  "status": "verified",
+  "platform": "MS-DOS",
+  "summary": "Prvý program firmy SOFTIP z roku 1991 na spracovanie platov a miezd. Už v prvom roku existencie firmy ho používalo 223 zákazníkov; z tejto agendy neskôr vyrástol personálny a mzdový systém SOFTIP HR PLUS.",
+  "storyMarkdown": "## Vznik firmy\n\nSpoločnosť SOFTIP, s. r. o. založili 26. marca 1991 v Banskej Bystrici štyria spoločníci: RNDr. Daniel Dobrota, Ing. Ján Kulhány, CSc., Mgr. Ľubomír Ludha a Mgr. Jozef Sudolský. Podľa výročnej správy firmy sa ich spolupráca datuje od roku 1988, keď začali vyvíjať prvé vlastné programy na spracovanie ekonomickej a mzdovej agendy.\n\n## Platy a mzdy\n\nPrvým programom novej firmy bol mzdový a platový systém Platy a mzdy. Výročná správa SOFTIPu k nemu uvádza, že už v prvom roku existencie firmy mal 223 zákazníkov a spoločnosť zamestnávala 27 pracovníkov.\n\n## Od miezd k podnikovému systému\n\nMzdová agenda zostala jedným z nosných pilierov firmy. V rokoch 1995 a 1996 Softip výrazne rástol pri zavádzaní registračných pokladníc. Neskôr prišiel ERP Prometeus/W, ktorým firma prešla z prostredia MS-DOS do Windows a ktorý je predchodcom dnešného SOFTIP PROFIT. Mzdy dnes pokrýva samostatný systém SOFTIP HR PLUS. Podľa vlastného marketingového tvrdenia na produktovej stránke má najviac zamestnancov v SR spracované mzdy práve v tomto systéme.\n\n## Kontext\n\nSOFTIP v roku 1994 vstúpil na český trh, v roku 1997 sa zmenil na akciovú spoločnosť a v roku 2007 začal partnerstvo so SAP. Výročná správa z roku 2020 firmu označuje za najväčšieho slovenského výrobcu podnikových informačných systémov.",
+  "cover": "/projects/softip-platy-a-mzdy-cover.png",
+  "coverAlt": "Produktová stránka SOFTIP HR PLUS s titulkom o spracovaní miezd a štatistikami 1 200+ slovenských spoločností, 9 000 personalistov a 300 000+ spracovaných výplat mesačne.",
+  "coverCredit": "Vlastný capture produktovej stránky SOFTIP HR PLUS pripravený pre MUSKSO. Ide o súčasný vizuál, nie dobovú snímku programu z roku 1991.",
+  "coverSourceUrl": "https://www.softip.sk/sk/produkty/hr-systemy/softip-hr-plus/",
+  "coverOrigin": "own-capture",
+  "coverLicense": "Vlastný capture použitého zdroja pre dokumentačné účely s uvedením URL.",
+  "sources": [
+    "https://web.archive.org/web/20250322024335/https://www.softip.sk/media/filer_public/a5/f9/a5f9b309-cd28-46e8-b379-4bd8f81419be/softip_vyrocna_sprava_2020_sk.pdf",
+    "https://web.archive.org/web/20240730060838/https://www.softip.sk/media/filer_public/2f/c5/2fc58630-a240-4175-9112-c4fe4ab54a9c/softip_vyrocna_sprava_2010.pdf",
+    "https://www.softip.sk/sk/produkty/hr-systemy/softip-hr-plus/",
+    "https://www.softip.sk/sk/o-nas/novinky/softip-35-rokov-skusenosti-velka-transformacia-a-este-vacsie-plany/",
+    "https://hnonline.sk/pr-clanky/653005-softip-ma-25-rokov-vyhrajte-25-cien"
+  ],
+  "company": "softip"
+}

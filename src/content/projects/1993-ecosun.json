@@ -1,0 +1,26 @@
+{
+  "id": "ecosun",
+  "title": "EcoSun",
+  "type": "application",
+  "year_start": 1993,
+  "importance": 3,
+  "authors": ["Jozef Škrabala"],
+  "tags": ["erp", "accounting", "payroll", "business", "1990s", "dos", "windows"],
+  "status": "verified",
+  "platform": "MS-DOS / Windows",
+  "summary": "Slovenský ekonomický a podnikový systém firmy SunSoft z Dolného Kubína. Prvú verziu vyvinul tím okolo Jozefa Škrabalu v roku 1993 pre DOS; z účtovníctva, skladov, fakturácie a miezd vyrástol do dnešného ERP s viac než 80 modulmi.",
+  "storyMarkdown": "## Vznik firmy a prvý program\n\nSpoločnosť SUNSOFT plus vznikla v roku 1991 v Dolnom Kubíne a podľa vlastného profilu pôsobí ako čisto slovenská firma bez zahraničného kapitálu a cudzieho know-how. V roku 1993 uviedla na trh vlastný ekonomický softvér EcoSun pre jednoduché aj podvojné účtovníctvo.\n\nKonateľ Jozef Škrabala v rozhovore pre Engineering.sk opisuje, že prvú verziu programov vyvinula „partia nadšencov“ ešte na platforme DOS. Okrem účtovníctva zahŕňala sklady, fakturáciu a mzdy. Ten istý rozhovor označuje Škrabalu za autora systému EcoSun; presné zloženie zakladateľského tímu verejné zdroje neuvádzajú.\n\n## Generácie produktu\n\n- 1995 – pribudol pokladničný systém s podporou hardvérového fiškálneho modulu\n- 2001 – všetky programy prešli na platformu Windows\n- 2008 – vývoj sa rozšíril o CRM, správu vyhradených technických zariadení a modul na riadenie spoločnosti\n\nPodľa oficiálneho profilu firmy sa EcoSun dnes nachádza v tretej generácii a pokrýva potreby takmer dvadsiatich odvetví. V rozhovore z roku 2023 Škrabala uvádza viac ako 80 modulov vrátane výroby, skladového hospodárstva a správy technických zariadení.\n\n## Súčasnosť\n\nEcoSun je dnes hlavným produktom spoločnosti a podľa jej vlastných údajov ho využívajú stovky firiem; SunSoft zároveň dodáva IT infraštruktúru a servis. Firma uvádza viac než 1 700 klientov a tím približne 30 odborníkov.\n\n## Poznámka k zdrojom\n\nRok 1993 ako vznik prvej verzie EcoSunu potvrdzujú dva nezávislé zdroje – oficiálny profil spoločnosti a rozhovor s konateľom v Engineering.sk. Marketingové stránky firmy neuvádzajú mená ďalších členov vývojového tímu, preto je autorstvo doložené len na úrovni konateľa a spomínanej skupiny vývojárov.",
+  "cover": "/projects/ecosun-cover.png",
+  "coverAlt": "Domovská stránka produktu EcoSun na sunsoft.sk s titulkom „EcoSun prináša jednoduchosť softvéru do každého podnikania“ a fotografiou ženy s tabletom.",
+  "coverCredit": "Vlastný capture produktovej stránky EcoSun (sunsoft.sk) pripravený pre MUSKSO. Ide o súčasný vizuál, nie dobovú snímku programu z roku 1993.",
+  "coverSourceUrl": "https://sunsoft.sk/erp-softver-ecosun/",
+  "coverOrigin": "own-capture",
+  "coverLicense": "Vlastný capture použitého zdroja pre dokumentačné účely s uvedením URL.",
+  "sources": [
+    "https://sunsoft.sk/o-nas",
+    "https://www.engineering.sk/sk/clanky2/informacne-technologie/45365-investicia-do-erp-je-strategicke-rozhodnutie",
+    "https://sunsoft.sk/erp-softver-ecosun",
+    "https://www.infoma.sk/firma-kontakt-cinnost.php?firma=39584"
+  ],
+  "company": "sunsoft"
+}

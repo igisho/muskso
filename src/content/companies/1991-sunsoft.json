@@ -1,0 +1,14 @@
+{
+  "id": "sunsoft",
+  "name": "SUNSOFT plus spol. s r. o.",
+  "overview": "Slovenská softvérová firma z Dolného Kubína založená v roku 1991. Vyvíja vlastný podnikový a ekonomický systém EcoSun, ktorý na trh uviedla v roku 1993; dnes ho používajú stovky firiem a spoločnosť patrí medzi stabilných dodávateľov ERP na Slovensku.",
+  "founded": 1991,
+  "milestones": [
+    { "year": 1991, "event": "Založenie spoločnosti SUNSOFT plus v Dolnom Kubíne; firma pôsobí ako čisto slovenská, bez zahraničného kapitálu." },
+    { "year": 1993, "event": "Uvedenie vlastného ekonomického softvéru EcoSun na platforme DOS – jednoduché a podvojné účtovníctvo, sklady, fakturácia a mzdy." },
+    { "year": 1995, "event": "Rozšírenie o pokladničný systém s podporou hardvérového fiškálneho modulu." },
+    { "year": 2001, "event": "Prechod všetkých programov na platformu Windows." },
+    { "year": 2008, "event": "Rozšírenie vývoja o CRM, správu vyhradených technických zariadení a modul na riadenie spoločnosti." }
+  ],
+  "projects": ["ecosun"]
+}

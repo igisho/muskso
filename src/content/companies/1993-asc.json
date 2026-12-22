@@ -1,0 +1,24 @@
+{
+  "id": "asc",
+  "name": "ASC Applied Software Consultants, s.r.o.",
+  "github": "https://github.com/asc-sk",
+  "overview": "Bratislavská softvérová spoločnosť založená v roku 1993. Vyvíja školský rozvrhový systém aSc TimeTables a nadväzujúcu platformu EduPage, ktorú používajú školy na Slovensku aj v zahraničí.",
+  "founded": 1993,
+  "milestones": [
+    {
+      "year": 1993,
+      "event": "Vznik spoločnosti ASC Applied Software Consultants, s.r.o. v Bratislave (27. októbra 1993) a začiatok vývoja rozvrhového programu aSc TimeTables."
+    },
+    {
+      "year": 1995,
+      "event": "Začiatok predaja programu aSc TimeTables."
+    },
+    {
+      "year": 2010,
+      "event": "V rokoch 2008–2010 sa rozvrhový generátor rozšíril do webovej školskej platformy EduPage."
+    }
+  ],
+  "projects": [
+    "asc-timetables"
+  ]
+}

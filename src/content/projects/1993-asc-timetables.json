@@ -1,0 +1,26 @@
+{
+  "id": "asc-timetables",
+  "title": "aSc TimeTables",
+  "type": "application",
+  "year_start": 1993,
+  "importance": 4,
+  "authors": ["Ján Gottweis", "Pavol Marton"],
+  "tags": ["education", "school", "timetabling", "scheduling", "software", "1990s", "desktop", "web"],
+  "status": "verified",
+  "platform": "Windows / Web",
+  "summary": "Slovenský program na automatické tvorenie školských rozvrhov. Vývoj sa začal v roku 1993, firma ho začala predávať v roku 1995 a dnes ho podľa vlastných údajov používa približne 200 000 škôl vo svete.",
+  "storyMarkdown": "## Vznik\n\nHistória programu sa začala v roku 1993, keď učiteľka strednej školy dostala za úlohu zostaviť rozvrh pre všetky triedy. Rozvrh sa vtedy skladal ručne na nástenke s farebnými papierikmi, a preto požiadala o pomoc svojich dvoch synov, v tom čase študentov informatiky.\n\nZáklad programu vznikal pod vedením Jána Gottweisa z firmy aSc Applied Software Consultants. Pavol Marton a synovia Jána Gottweisa strávili približne rok vývojom algoritmu, ktorý dokázal spracovať stovky obmedzení tak, aby učitelia ani triedy neboli na dvoch miestach naraz. Firma ASC Applied Software Consultants, s.r.o. bola podľa obchodných registrov založená 27. októbra 1993 v Bratislave.\n\n## Prvé roky a rozšírenie\n\nPodľa článku o histórii EduPage, ktorý vychádza z článku týždenníka Trend z roku 2010, začala firma program predávať v roku 1995. Softvér sa postupne rozšíril do desiatok tisíc platiacich škôl a podľa toho istého článku bol používaný v 117 krajinách.\n\nProgram neexperimentoval s novými konceptmi, ale napodobňoval tradičný spôsob tvorby rozvrhov známy zo školských nástenných rozvrhov. Podľa článku sa o podobný systém pokúšali aj zahraničné firmy vrátane Microsoftu; slovenský produkt uspel najmä vďaka intuitívnemu ovládaniu a prekladom do desiatok jazykov.\n\n## Súčasnosť\n\nOficiálna stránka asctimetables.com v roku 2026 uvádza viac než 30 rokov skúseností s tvorbou rozvrhov a tvrdí, že program používa približne 200 000 škôl vo svete. Súčasťou ponuky je automatický generátor rozvrhov, suplovanie, triedne knihy a mobilné aplikácie.\n\n## Poznámka k zdrojom\n\nRok 1993 ako začiatok vývoja potvrdzuje článok o histórii projektu aj dátum vzniku spoločnosti v obchodných registroch. Predaj programu sa podľa článku začal v roku 1995. Oficiálna stránka uvádza zaokrúhlený údaj „30 rokov“ a počet škôl 200 000; ide o údaj samotnej firmy, nie o nezávislé meranie.",
+  "cover": "/projects/asc-timetables-cover.png",
+  "coverAlt": "Domovská stránka aSc TimeTables s titulkom „30 YEARS OF TIMETABLING EXPERTISE ENHANCED BY THE LATEST AI“ a vetou „TRUSTED BY 200,000 SCHOOLS WORLDWIDE“, s obrázkom notebooku s rozvrhom a recenziami škôl.",
+  "coverCredit": "Vlastný capture domovskej stránky asctimetables.com pripravený pre MUSKSO. Ide o súčasný vizuál, nie dobovú snímku programu z roku 1993.",
+  "coverSourceUrl": "https://www.asctimetables.com/",
+  "coverOrigin": "own-capture",
+  "coverLicense": "Vlastný capture použitého zdroja pre dokumentačné účely s uvedením URL.",
+  "sources": [
+    "https://www.asctimetables.com/",
+    "https://www.asc.sk/",
+    "https://watson.sk/index.php?option=com_content&view=article&id=5527",
+    "https://www.finstat.sk/31361161"
+  ],
+  "company": "asc"
+}

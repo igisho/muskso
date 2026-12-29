@@ -1,0 +1,31 @@
+{
+  "id": "cauldron",
+  "name": "Cauldron Ltd.",
+  "overview": "Cauldron bolo bratislavské herné štúdio založené v roku 1996 Davidom Ďurčákom a Mariánom Ferkom. Vyvinulo hry Quadrax, Spellcross, Battle Isle 4 a Chaser; v marci 2014 pokračovalo ako Bohemia Interactive Slovakia.",
+  "founded": 1996,
+  "milestones": [
+    {
+      "year": 1996,
+      "event": "Založenie štúdia Cauldron v Bratislave Davidom Ďurčákom a Mariánom Ferkom."
+    },
+    {
+      "year": 1997,
+      "event": "Vydanie ťahovej stratégie Spellcross."
+    },
+    {
+      "year": 2000,
+      "event": "Vydanie stratégie Battle Isle 4: The Andosia War."
+    },
+    {
+      "year": 2003,
+      "event": "Vydanie sci-fi akcie Chaser na vlastnom engine cloakNT."
+    },
+    {
+      "year": 2014,
+      "event": "28. marca 2014 štúdio pokračuje pod názvom Bohemia Interactive Slovakia."
+    }
+  ],
+  "projects": [
+    "chaser"
+  ]
+}

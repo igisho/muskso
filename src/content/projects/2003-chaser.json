@@ -1,0 +1,36 @@
+{
+  "id": "chaser",
+  "title": "Chaser",
+  "type": "game",
+  "year_start": 2003,
+  "importance": 4,
+  "authors": [
+    "Cauldron"
+  ],
+  "tags": [
+    "game",
+    "fps",
+    "sci-fi",
+    "action",
+    "pc",
+    "cauldron"
+  ],
+  "status": "verified",
+  "platform": "PC (Windows)",
+  "summary": "Chaser je sci-fi FPS od bratislavského štúdia Cauldron. Hráč sa ako agent John Chaser prebúdza na lodi H.M.S. Majestic a pátra po svojej identite. Hra vyšla v roku 2003 na vlastnom engine cloakNT.",
+  "storyMarkdown": "## Vznik a vydanie\n\nChaser vyvíjalo bratislavské štúdio Cauldron a pôvodne ho vydalo rakúske vydavateľstvo JoWooD Productions. Hra vyšla v roku 2003 pre Windows; obchod Steam uvádza dátum vydania 22. august 2003. Pre Cauldron, dovtedy známy najmä stratégiou Spellcross a logickou hrou Quadrax, to bol prvý veľký 3D akčný titul.\n\n## Príbeh a hrateľnosť\n\nDej sa odohráva v roku 2044. Organizácia MARSCORP (Martian Security and Economics Committee) pod vedením Samuela Longwooda postupne získava kontrolu nad ťažobnými právami na Marse. Hráč hrá agenta Johna Chasera, ktorý sa bez spomienok prebúdza na vesmírnej lodi H.M.S. Majestic a snaží sa zistiť, kto je a prečo ho prenasledujú. Cesta vedie z lode na Zem, cez Sibír až na Mars.\n\nHra kombinuje strieľanie z pohľadu prvej osoby s prvkami špionážneho thrilleru; súčasťou bola aj multiplayerová zložka s podporou dedikovaných serverov.\n\n## Technológia\n\nChaser bežal na vlastnom 3D engine štúdia s názvom cloakNT. Štúdio na ňom postavilo aj ďalšie tituly. Recenzia na Sector.sk vyzdvihla vlastný engine a futuristickú atmosféru, ktorá sa inšpirovala filmom Total Recall.\n\n## Prijatie a odkaz\n\nSector.sk v roku 2023 zaradil Chaser do výberu 30 slovenských hier za 30 rokov republiky a označil ho za pre mnohých najlepšiu a najznámejšiu slovenskú hru. Hra je dnes dostupná na Steame.",
+  "cover": "/projects/chaser-cover.png",
+  "coverAlt": "Stránka hry Chaser v obchode Steam so screenshotmi zo hry a údajmi o vývojárovi Cauldron.",
+  "coverCredit": "Vlastný capture zo Steam obchodu pripravený pre MUSKSO.",
+  "coverSourceUrl": "https://store.steampowered.com/app/39670/Chaser/",
+  "coverOrigin": "own-capture",
+  "coverLicense": "Vlastný capture pre dokumentačné účely.",
+  "sources": [
+    "https://store.steampowered.com/app/39670/Chaser/",
+    "https://www.sector.sk/recenzia/9004/chaser.htm",
+    "https://www.sector.sk/novinka/282812/30-slovenskych-hier-za-30-rokov-slovenskej-republiky.htm",
+    "https://sk.wikipedia.org/wiki/Chaser_(po%C4%8D%C3%ADta%C4%8Dov%C3%A1_hra)",
+    "https://visiongame.cz/hra/chaser/"
+  ],
+  "company": "cauldron"
+}
